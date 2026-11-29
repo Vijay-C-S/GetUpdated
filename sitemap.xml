@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/blogs.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -769,6 +769,16 @@
     <image:image>
       <image:loc>https://www.getupdated.in/images/jenni-ai-writing-assistant.webp</image:loc>
       <image:title>Jenni AI Review 2026 — Best AI Writing Assistant | GetUpdated</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.getupdated.in/blogs/johnson-controls-it-intern-oracle-fusion-hiring-freshers-bengaluru-2026.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.getupdated.in/images/johnson-controls-it-intern-oracle-fusion-hiring-freshers-bengaluru-2026.webp</image:loc>
+      <image:title>Johnson Controls IT Intern Hiring 2026 Bengaluru</image:title>
     </image:image>
   </url>
   <url>
