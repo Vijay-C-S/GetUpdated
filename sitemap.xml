@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/blogs.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1089,6 +1089,16 @@
     <image:image>
       <image:loc>https://www.getupdated.in/images/Razorthink.webp</image:loc>
       <image:title>Razorthink Trainee Software Engineer Bangalore | Apply Now</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.getupdated.in/blogs/rcf-technician-trainee-recruitment-mechanical-electrical-instrumentation-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.getupdated.in/images/rcf-technician-trainee-recruitment-mechanical-electrical-instrumentation-2026.webp</image:loc>
+      <image:title>RCF Technician Trainee Recruitment 2026: Apply by 19 Dec</image:title>
     </image:image>
   </url>
   <url>
