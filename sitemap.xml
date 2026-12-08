@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/blogs.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -179,6 +179,16 @@
     <image:image>
       <image:loc>https://www.getupdated.in/images/ametek-fpga-engineer-hiring-freshers-bengaluru-2026.webp</image:loc>
       <image:title>AMETEK FPGA Engineer Hiring Freshers 2026 Bengaluru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.getupdated.in/blogs/amoga-talent-acquisition-intern-hiring-freshers-remote-2026.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.getupdated.in/images/amoga-talent-acquisition-intern-hiring-freshers-remote-2026.webp</image:loc>
+      <image:title>Amoga Talent Acquisition Intern 2026 – Remote, ₹12,000</image:title>
     </image:image>
   </url>
   <url>
