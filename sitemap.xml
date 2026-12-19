@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/blogs.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1389,6 +1389,16 @@
     <image:image>
       <image:loc>https://www.getupdated.in/images/rork.webp</image:loc>
       <image:title>Rork Review 2026 — Build Apps from a Prompt | GetUpdated</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.getupdated.in/blogs/rrb-assistant-track-maintainer-pointsman-recruitment-35600-posts-2026.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.getupdated.in/images/rrb-assistant-track-maintainer-pointsman-recruitment-35600-posts-2026.webp</image:loc>
+      <image:title>RRB Recruitment 2026: 35,600 Track Maintainer Posts</image:title>
     </image:image>
   </url>
   <url>
