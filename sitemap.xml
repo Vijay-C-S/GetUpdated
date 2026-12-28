@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/blogs.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://www.getupdated.in/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1729,6 +1729,16 @@
     <image:image>
       <image:loc>https://www.getupdated.in/images/uidai.webp</image:loc>
       <image:title>UIDAI Aadhaar Technology Internship 2026 Bengaluru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.getupdated.in/blogs/uiic-assistant-recruitment-400-posts-apply-online-2026.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.getupdated.in/images/uiic-assistant-recruitment-400-posts-apply-online-2026.webp</image:loc>
+      <image:title>UIIC Assistant Recruitment 2026: 400 Posts, Apply Online</image:title>
     </image:image>
   </url>
   <url>
